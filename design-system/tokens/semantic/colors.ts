@@ -3,8 +3,8 @@ import { primitiveColors } from "../primitives/colors";
 export const colors = {
   // Backgrounds
   background: {
-    primary: "#FFFFFF",
-    secondary: primitiveColors.gray[50],
+    primary: "var(--color-bg-primary, #FFFFFF)",
+    secondary: "var(--color-bg-secondary, #F2F2F2)",
     tertiary: primitiveColors.gray[100],
     inverse: primitiveColors.gray[900],
     blue: primitiveColors.blue[50],
@@ -16,8 +16,8 @@ export const colors = {
 
   // Text
   text: {
-    primary: primitiveColors.gray[900],
-    secondary: primitiveColors.gray[400],
+    primary: "var(--color-text-primary, #0D0A05)",
+    secondary: "var(--color-text-secondary, #555350)",
     muted: primitiveColors.gray[300],
     inverse: "#FFFFFF",
   },
@@ -38,8 +38,8 @@ export const colors = {
 
   // Borders
   border: {
-    primary: primitiveColors.gray[200],
-    secondary: primitiveColors.gray[100],
+    primary: "var(--color-border, #DADAD9)",
+    secondary: "var(--color-border, #DADAD9)",
   },
 
   // Status

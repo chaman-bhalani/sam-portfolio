@@ -1,0 +1,371 @@
+{
+  "personal": {
+    "name": "Sam",
+    "role": "Front-End Developer",
+    "initial": "S",
+    "shortBio": "Front-End Developer building intuitive, resilient web applications.",
+    "statusBadge": "Available for New Opportunities",
+    "email": "sam@example.com",
+    "social": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com"
+    }
+  },
+  "navigation": {
+    "links": [
+      {
+        "label": "About",
+        "href": "/#about"
+      },
+      {
+        "label": "Capabilities",
+        "href": "/#capabilities"
+      },
+      {
+        "label": "Experience",
+        "href": "/#stats"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects"
+      },
+      {
+        "label": "Contact",
+        "href": "/#contact"
+      }
+    ],
+    "action": {
+      "label": "Hire Me",
+      "href": "/#contact"
+    }
+  },
+  "hero": {
+    "scheme": "neutral",
+    "badge": "Available for New Opportunities",
+    "title": "I build clean interfaces that work",
+    "description": "Two years of front-end development. I write code that matters. React, JavaScript, and design systems are my tools.",
+    "primaryCta": {
+      "label": "View work",
+      "href": "/projects"
+    },
+    "secondaryCta": {
+      "label": "Learn more",
+      "href": "#capabilities"
+    },
+    "microStats": [
+      {
+        "value": "2+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "12+",
+        "label": "Shipped Projects"
+      },
+      {
+        "value": "100%",
+        "label": "Clean Code & A11y"
+      }
+    ],
+    "codePreview": {
+      "fileName": "Developer.tsx",
+      "developer": {
+        "name": "Sam",
+        "role": "Front-End Engineer",
+        "experience": "2 years",
+        "stack": [
+          "React 19",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "focus": "Design systems & intuitive UI",
+        "status": "Ready to build"
+      },
+      "footerBadge": "Built with Relume Design System",
+      "version": "v2.0"
+    }
+  },
+  "capabilities": {
+    "scheme": "blue",
+    "tag": "Capabilities",
+    "title": "What I do best",
+    "description": "Building responsive interfaces that scale.",
+    "items": [
+      {
+        "heading": "React",
+        "subHeading": "Component architecture & state",
+        "content": "Building scalable, modular interfaces with React 19, Server Components, clean hooks, and predictable state management.",
+        "link": {
+          "label": "Explore React Work",
+          "href": "/projects"
+        },
+        "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "heading": "JavaScript / TypeScript",
+        "subHeading": "Modern ES6+ patterns & clean code",
+        "content": "Writing robust, type-safe logic, asynchronous data workflows, and accessible interactive behaviors that run smoothly across browsers.",
+        "link": {
+          "label": "Explore JavaScript Code",
+          "href": "/projects"
+        },
+        "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "heading": "Design Systems",
+        "subHeading": "Consistency across products & platforms",
+        "content": "Translating design tokens, responsive typography, and tactile UI components into living, accessible Tailwind component systems.",
+        "link": {
+          "label": "Explore Design System",
+          "href": "/projects"
+        },
+        "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+  "stats": {
+    "scheme": "yellow",
+    "tag": "Track Record",
+    "title": "The work speaks for itself",
+    "description": "Two years building interfaces that users trust. Every project refined through iteration and attention to detail. The code is clean, the design is purposeful.",
+    "items": [
+      {
+        "variant": "stat",
+        "heading": "12",
+        "subHeading": "Projects completed",
+        "content": "From concept to production, shipped and live",
+        "className": "md:row-span-2"
+      },
+      {
+        "variant": "image",
+        "image": "https://d1p38huyj6upaa.cloudfront.net/default-42.jpg"
+      },
+      {
+        "variant": "stat",
+        "heading": "8",
+        "subHeading": "Technologies",
+        "content": "React, JavaScript, and modern tools"
+      },
+      {
+        "variant": "stat",
+        "heading": "2",
+        "subHeading": "Years Exp",
+        "content": "Building interfaces that scale"
+      },
+      {
+        "variant": "image",
+        "image": "https://d1p38huyj6upaa.cloudfront.net/default-3.jpg"
+      }
+    ]
+  },
+  "portfolio": {
+    "scheme": "secondary",
+    "tag": "Work",
+    "title": "Featured projects",
+    "description": "A selection of recent work built with care.",
+    "seeAllCta": {
+      "label": "See all projects",
+      "href": "/projects"
+    },
+    "projectsPage": {
+      "tag": "Portfolio",
+      "title": "All Projects",
+      "description": "A comprehensive showcase of production apps, component systems, and front-end experiments built over the past two years.",
+      "categories": [
+        "All",
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Design Systems"
+      ]
+    },
+    "featuredProjectIds": [
+      "ecommerce-platform",
+      "task-management-app",
+      "design-system"
+    ],
+    "projects": [
+      {
+        "id": "ecommerce-platform",
+        "heading": "E-commerce Platform",
+        "subHeading": "Responsive storefront with cart functionality",
+        "content": "A fast, responsive online storefront featuring dynamic product filtering, persistent cart state, and checkout interaction flows.",
+        "category": "React",
+        "tags": [
+          "React",
+          "JavaScript",
+          "CSS",
+          "Next.js"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "task-management-app",
+        "heading": "Task Management App",
+        "subHeading": "Collaborative tool for teams to organize work",
+        "content": "A modern Kanban and sprint management application with real-time updates, drag-and-drop tasks, and responsive mobile layouts.",
+        "category": "TypeScript",
+        "tags": [
+          "React",
+          "Node.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "design-system",
+        "heading": "Design System",
+        "subHeading": "Component library for consistent brand experience",
+        "content": "A cohesive UI component system built with token-based design primitives, tactile button physics, and comprehensive accessibility.",
+        "category": "Design Systems",
+        "tags": [
+          "React",
+          "Storybook",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "analytics-dashboard",
+        "heading": "Analytics Dashboard",
+        "subHeading": "Real-time metrics and data visualization",
+        "content": "Interactive data dashboard with customizable chart widgets, live metric streams, and accessible tabular summaries.",
+        "category": "React",
+        "tags": [
+          "React",
+          "TypeScript",
+          "Charts",
+          "Tailwind CSS"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "weather-forecast-app",
+        "heading": "Weather Forecast Application",
+        "subHeading": "Location-aware weather intelligence",
+        "content": "Clean weather forecast app leveraging browser geolocation, third-party weather APIs, and dynamic ambient background themes.",
+        "category": "JavaScript",
+        "tags": [
+          "JavaScript",
+          "APIs",
+          "CSS Modules",
+          "Responsive"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "portfolio-starter-theme",
+        "heading": "Portfolio Starter Theme",
+        "subHeading": "High-performance developer template",
+        "content": "An open-source portfolio template optimized for 100/100 Lighthouse performance, semantic HTML5, and dark mode toggling.",
+        "category": "Design Systems",
+        "tags": [
+          "Next.js",
+          "Tailwind CSS",
+          "A11y",
+          "Performance"
+        ],
+        "link": {
+          "label": "View Project",
+          "href": "https://github.com"
+        },
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+  "cta": {
+    "scheme": "dark",
+    "tag": "Get In Touch",
+    "title": "Ready to work together",
+    "description": "View the full portfolio or reach out to discuss your next project. I build interfaces that matter.",
+    "primaryCta": {
+      "label": "Contact Me",
+      "href": "mailto:sam@example.com"
+    },
+    "secondaryCta": {
+      "label": "View All Projects",
+      "href": "/projects"
+    }
+  },
+  "footer": {
+    "brand": {
+      "name": "Sam",
+      "initial": "S",
+      "description": "Front-End Developer building intuitive, resilient web applications."
+    },
+    "links": [
+      {
+        "label": "About",
+        "href": "/#about"
+      },
+      {
+        "label": "Capabilities",
+        "href": "/#capabilities"
+      },
+      {
+        "label": "Experience",
+        "href": "/#stats"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects"
+      },
+      {
+        "label": "Contact",
+        "href": "/#contact"
+      }
+    ],
+    "social": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com"
+      },
+      {
+        "label": "Twitter",
+        "href": "https://twitter.com"
+      }
+    ],
+    "copyright": "© 2026 Sam • Front-End Portfolio. All rights reserved.",
+    "legalLinks": [
+      {
+        "label": "Privacy Policy",
+        "href": "#"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "#"
+      },
+      {
+        "label": "Cookies Settings",
+        "href": "#"
+      }
+    ]
+  }
+}

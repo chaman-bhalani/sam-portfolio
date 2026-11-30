@@ -13,22 +13,321 @@
 
   /* Brand */
   --color-brand: #1e90ff;
-  --color-brand-hover: #1873CCD;
+  --color-brand-hover: #1873ccd;
 
   /* Border */
-  --color-border: #b6b5b4;
+  --color-border: #dadad9;
+
+  /* Default Scheme Variables */
+  --scheme-bg: #fafafa;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #18181b;
+  --scheme-text-muted: #71717a;
+  --scheme-border: #e4e4e7;
+  --scheme-badge-bg: #f4f4f5;
+  --scheme-badge-text: #18181b;
+  --scheme-badge-border: #d4d4d8;
+  --scheme-badge-shadow: #a1a1aa;
+  --scheme-card-shadow: #d4d4d8;
+  --scheme-brand: #2563eb;
+  --scheme-brand-hover: #1d4ed8;
+  --scheme-brand-shadow: #1e40af;
+  --scheme-btn-text: #ffffff;
 }
 
-/* 🌙 DARK MODE (optional for later) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg-primary: #0d0a05;
-    --color-text-primary: #ffffff;
-  }
+/* 🎨 1. LIGHT MODE SCHEMES (Soft matte background with distinct tinted badge fills) */
+[data-scheme="neutral"], .scheme-neutral {
+  --scheme-bg: #fafafa;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #18181b;
+  --scheme-text-muted: #71717a;
+  --scheme-border: #e4e4e7;
+  --scheme-badge-bg: #f4f4f5;
+  --scheme-badge-text: #18181b;
+  --scheme-badge-border: #d4d4d8;
+  --scheme-badge-shadow: #a1a1aa;
+  --scheme-card-shadow: #71717a;
+  --scheme-brand: #2563eb;
+  --scheme-brand-hover: #1d4ed8;
+  --scheme-brand-shadow: #1e40af;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="secondary"], .scheme-secondary {
+  --scheme-bg: #f4f4f5;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #18181b;
+  --scheme-text-muted: #71717a;
+  --scheme-border: #e4e4e7;
+  --scheme-badge-bg: #e4e4e7;
+  --scheme-badge-text: #18181b;
+  --scheme-badge-border: #d4d4d8;
+  --scheme-badge-shadow: #a1a1aa;
+  --scheme-card-shadow: #71717a;
+  --scheme-brand: #2563eb;
+  --scheme-brand-hover: #1d4ed8;
+  --scheme-brand-shadow: #1e40af;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="blue"], .scheme-blue {
+  --scheme-bg: #e2eaf2;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #0f1c2e;
+  --scheme-text-muted: #475a72;
+  --scheme-border: #9eb5ce;
+  --scheme-badge-bg: #d4e3f2;
+  --scheme-badge-text: #1d4ed8;
+  --scheme-badge-border: #8da8c7;
+  --scheme-badge-shadow: #1e40af;
+  --scheme-card-shadow: #2563eb;
+  --scheme-brand: #2563eb;
+  --scheme-brand-hover: #1d4ed8;
+  --scheme-brand-shadow: #1e40af;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="violet"], .scheme-violet {
+  --scheme-bg: #f8f3ff;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #32164a;
+  --scheme-text-muted: #5e3a82;
+  --scheme-border: #e3d1fc;
+  --scheme-badge-bg: #f3e8ff;
+  --scheme-badge-text: #7c3aed;
+  --scheme-badge-border: #c4b5fd;
+  --scheme-badge-shadow: #7c3aed;
+  --scheme-card-shadow: #7c3aed;
+  --scheme-brand: #7c3aed;
+  --scheme-brand-hover: #6d28d9;
+  --scheme-brand-shadow: #5b21b6;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="yellow"], .scheme-yellow {
+  --scheme-bg: #fffbf2;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #453210;
+  --scheme-text-muted: #785a22;
+  --scheme-border: #f5e2b5;
+  --scheme-badge-bg: #fef3c7;
+  --scheme-badge-text: #b45309;
+  --scheme-badge-border: #fcd34d;
+  --scheme-badge-shadow: #d97706;
+  --scheme-card-shadow: #d97706;
+  --scheme-brand: #d97706;
+  --scheme-brand-hover: #b45309;
+  --scheme-brand-shadow: #92400e;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="pink"], .scheme-pink {
+  --scheme-bg: #fff2f8;
+  --scheme-card-bg: #ffffff;
+  --scheme-text: #4a1330;
+  --scheme-text-muted: #82305a;
+  --scheme-border: #fcd0e5;
+  --scheme-badge-bg: #fce7f3;
+  --scheme-badge-text: #db2777;
+  --scheme-badge-border: #f9a8d4;
+  --scheme-badge-shadow: #db2777;
+  --scheme-card-shadow: #db2777;
+  --scheme-brand: #db2777;
+  --scheme-brand-hover: #be185d;
+  --scheme-brand-shadow: #9d174d;
+  --scheme-btn-text: #ffffff;
+}
+
+[data-scheme="dark"], .scheme-dark {
+  --scheme-bg: #101114;
+  --scheme-card-bg: #1a1b20;
+  --scheme-text: #f4f4f5;
+  --scheme-text-muted: #9fa1a9;
+  --scheme-border: #2c2e36;
+  --scheme-badge-bg: #24262d;
+  --scheme-badge-text: #f4f4f5;
+  --scheme-badge-border: #464a57;
+  --scheme-badge-shadow: #121317;
+  --scheme-card-shadow: #3b82f6;
+  --scheme-brand: #3b82f6;
+  --scheme-brand-hover: #60a5fa;
+  --scheme-brand-shadow: #1d4ed8;
+  --scheme-btn-text: #ffffff;
+}
+
+/* 🌙 2. DARK MODE OVERRIDES (Refined Soft Matte Finish with Crisp Colored Tactile Shadows) */
+.dark {
+  --color-bg-primary: #121316;
+  --color-bg-secondary: #181a1f;
+  --color-text-primary: #f4f4f5;
+  --color-text-secondary: #a1a1aa;
+  --color-border: #32353e;
+}
+
+.dark [data-scheme="neutral"], .dark.scheme-neutral {
+  --scheme-bg: #121316;
+  --scheme-card-bg: #1e2025;
+  --scheme-text: #f4f4f5;
+  --scheme-text-muted: #a1a1aa;
+  --scheme-border: #32353e;
+  --scheme-badge-bg: #282a32;
+  --scheme-badge-text: #f4f4f5;
+  --scheme-badge-border: #4a4e5c;
+  --scheme-badge-shadow: #14151a;
+  --scheme-card-shadow: #4a4e5c;
+  --scheme-brand: #3b82f6;
+  --scheme-brand-hover: #60a5fa;
+  --scheme-brand-shadow: #1d4ed8;
+  --scheme-btn-text: #ffffff;
+}
+
+.dark [data-scheme="secondary"], .dark.scheme-secondary {
+  --scheme-bg: #16181c;
+  --scheme-card-bg: #22252b;
+  --scheme-text: #f4f4f5;
+  --scheme-text-muted: #a1a1aa;
+  --scheme-border: #373b45;
+  --scheme-badge-bg: #2c3038;
+  --scheme-badge-text: #f4f4f5;
+  --scheme-badge-border: #4e5362;
+  --scheme-badge-shadow: #16171b;
+  --scheme-card-shadow: #4e5362;
+  --scheme-brand: #3b82f6;
+  --scheme-brand-hover: #60a5fa;
+  --scheme-brand-shadow: #1d4ed8;
+  --scheme-btn-text: #ffffff;
+}
+
+.dark [data-scheme="blue"], .dark.scheme-blue {
+  --scheme-bg: #13161c;
+  --scheme-card-bg: #1e2430;
+  --scheme-text: #f1f5f9;
+  --scheme-text-muted: #94a3b8;
+  --scheme-border: #354054;
+  --scheme-badge-bg: #273142;
+  --scheme-badge-text: #93c5fd;
+  --scheme-badge-border: #4a5b77;
+  --scheme-badge-shadow: #1d4ed8;
+  --scheme-card-shadow: #3b82f6;
+  --scheme-brand: #3b82f6;
+  --scheme-brand-hover: #60a5fa;
+  --scheme-brand-shadow: #1d4ed8;
+  --scheme-btn-text: #ffffff;
+}
+
+.dark [data-scheme="violet"], .dark.scheme-violet {
+  --scheme-bg: #161320;
+  --scheme-card-bg: #211c30;
+  --scheme-text: #f5f2fd;
+  --scheme-text-muted: #a69bbd;
+  --scheme-border: #372e4e;
+  --scheme-badge-bg: #2b2340;
+  --scheme-badge-text: #c4b5fd;
+  --scheme-badge-border: #a78bfa;
+  --scheme-badge-shadow: #7c3aed;
+  --scheme-card-shadow: #a78bfa;
+  --scheme-brand: #a78bfa;
+  --scheme-brand-hover: #c4b5fd;
+  --scheme-brand-shadow: #7c3aed;
+  --scheme-btn-text: #1e1236;
+}
+
+.dark [data-scheme="yellow"], .dark.scheme-yellow {
+  --scheme-bg: #181612;
+  --scheme-card-bg: #25221b;
+  --scheme-text: #faf7ee;
+  --scheme-text-muted: #aba28d;
+  --scheme-border: #3e382b;
+  --scheme-badge-bg: #322b1f;
+  --scheme-badge-text: #fde68a;
+  --scheme-badge-border: #fbbf24;
+  --scheme-badge-shadow: #b45309;
+  --scheme-card-shadow: #f59e0b;
+  --scheme-brand: #f59e0b;
+  --scheme-brand-hover: #fbbf24;
+  --scheme-brand-shadow: #b45309;
+  --scheme-btn-text: #271602;
+}
+
+.dark [data-scheme="pink"], .dark.scheme-pink {
+  --scheme-bg: #191216;
+  --scheme-card-bg: #271b22;
+  --scheme-text: #fdf2f7;
+  --scheme-text-muted: #ad93a0;
+  --scheme-border: #422a38;
+  --scheme-badge-bg: #35212c;
+  --scheme-badge-text: #f9a8d4;
+  --scheme-badge-border: #f472b6;
+  --scheme-badge-shadow: #be185d;
+  --scheme-card-shadow: #f472b6;
+  --scheme-brand: #f472b6;
+  --scheme-brand-hover: #f9a8d4;
+  --scheme-brand-shadow: #be185d;
+  --scheme-btn-text: #37061d;
+}
+
+.dark [data-scheme="dark"], .dark.scheme-dark {
+  --scheme-bg: #101114;
+  --scheme-card-bg: #1a1b20;
+  --scheme-text: #f4f4f5;
+  --scheme-text-muted: #9fa1a9;
+  --scheme-border: #2c2e36;
+  --scheme-badge-bg: #24262d;
+  --scheme-badge-text: #f4f4f5;
+  --scheme-badge-border: #464a57;
+  --scheme-badge-shadow: #121317;
+  --scheme-card-shadow: #3b82f6;
+  --scheme-brand: #3b82f6;
+  --scheme-brand-hover: #60a5fa;
+  --scheme-brand-shadow: #1d4ed8;
+  --scheme-btn-text: #ffffff;
 }
 
 /* 🧠 BASE STYLES */
 body {
   margin: 0;
   padding: 0;
+}
+
+/* 📏 CONTENT CONTAINER MAX-WIDTH FIX */
+/* Prevent custom spacing tokens (xs: 4px .. 3xl: 64px) from collapsing max-w-* into narrow vertical pillars */
+.max-w-xs { max-width: 20rem !important; }
+.max-w-sm { max-width: 24rem !important; }
+.max-w-md { max-width: 28rem !important; }
+.max-w-lg { max-width: 32rem !important; }
+.max-w-xl { max-width: 36rem !important; }
+.max-w-2xl { max-width: 42rem !important; }
+.max-w-3xl { max-width: 48rem !important; }
+.max-w-4xl { max-width: 56rem !important; }
+.max-w-5xl { max-width: 64rem !important; }
+.max-w-6xl { max-width: 72rem !important; }
+.max-w-7xl { max-width: 80rem !important; }
+.max-w-prose { max-width: 65ch !important; }
+
+/* 🧱 TACTILE 3D CONTINUOUS EXTRUSION (Fills diagonal steps 1px-6px to eliminate corner gaps on rounded cards) */
+.card-tactile {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-tactile:hover {
+  transform: translate(-4px, -4px);
+  border-color: var(--scheme-card-shadow) !important;
+  box-shadow:
+    1px 1px 0 0 var(--scheme-card-shadow),
+    2px 2px 0 0 var(--scheme-card-shadow),
+    3px 3px 0 0 var(--scheme-card-shadow),
+    4px 4px 0 0 var(--scheme-card-shadow),
+    5px 5px 0 0 var(--scheme-card-shadow),
+    6px 6px 0 0 var(--scheme-card-shadow) !important;
+}
+
+.hero-developer-box {
+  border-color: var(--scheme-border) !important;
+  box-shadow:
+    1px 1px 0 0 var(--scheme-border),
+    2px 2px 0 0 var(--scheme-border),
+    3px 3px 0 0 var(--scheme-border),
+    4px 4px 0 0 var(--scheme-border),
+    5px 5px 0 0 var(--scheme-border),
+    6px 6px 0 0 var(--scheme-border) !important;
 }
